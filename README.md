@@ -1,9 +1,3 @@
-## 📘 Assignment Overview
-
-### **Assignment 3: Phishing Email Detection**
-
-The notebook `Phishing_Email_Detection_Assignment 3-gms72.ipynb` demonstrates the use of machine learning models to classify phishing and legitimate emails. The goal is to apply data-driven approaches to identify potentially malicious messages and support email security efforts.
-
 ---
 
 ## 💻 Notebook Description
